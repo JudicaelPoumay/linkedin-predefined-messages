@@ -1,0 +1,29 @@
+/* LinkedIn Predefined Messages - Content Styles */
+
+.linkedin-predefined-btn {
+  transition: all 0.15s ease !important;
+}
+
+.linkedin-predefined-btn:hover {
+  background-color: #0a66c2 !important;
+  color: white !important;
+  border-color: #0a66c2 !important;
+}
+
+.linkedin-predefined-btn:hover svg {
+  color: white !important;
+}
+
+.linkedin-predefined-btn:active {
+  transform: scale(0.98);
+}
+
+/* Ensure our buttons match LinkedIn's styling */
+.conversations-quick-replies__container[data-customized] .conversations-quick-replies__reply {
+  margin-right: 8px;
+}
+
+.conversations-quick-replies__container[data-customized] .conversations-quick-replies__reply:last-child {
+  margin-right: 0;
+}
+
